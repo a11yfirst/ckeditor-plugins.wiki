@@ -1,6 +1,7 @@
 Welcome to the ckeditor-plugins wiki!
 
-Due by Jan 9, 2017
+Plugin Assignment
 * Manjesh - Heading/Block Format
 * Ojus - List
 
+Due by Jan 9, 2017
