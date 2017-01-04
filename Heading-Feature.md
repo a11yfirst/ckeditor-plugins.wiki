@@ -1,8 +1,15 @@
 ## Overview
 The heading feature allows a user to either insert or convert an existing text block as a heading element, or conversely to convert an existing heading element to plain text.
 
-## Accessibility requirement
+## Accessibility Requirement
 Heading levels should convey consistent structure in the document. In other words, heading levels should be incremental and should not be skipped. 
 
 ## Task Description
-User want to insert a heading, or convert existing text block to a heading.
+User wants to insert a heading, or convert an existing text block to a heading.
+
+### Action
+* Select Heading menu
+* Menu displays all possible heading levels (2 through 6) but only the available heading levels are available.
+* User selects desired heading level and the block of text defined by the cursor location is converted to a heading element of the selected level.
+
+### Example 1
