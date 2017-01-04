@@ -6,7 +6,7 @@ Definition of "Feature": modifications to behavior of CKEditor that guide users 
 
 This features include:
 
-* Heading
+* [[Heading|Heading Feature]]
 * List
 * Link
 * Image
