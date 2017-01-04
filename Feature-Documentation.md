@@ -12,4 +12,4 @@ This features include:
 * Image
 * Table
 * Other block formatted elements
-*[[A11y Checker|A11y Checker]]
+* [[A11y Checker|A11y Checker]]
