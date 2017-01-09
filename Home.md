@@ -11,8 +11,8 @@ This is the link to the project website: https://publish.illinois.edu/a11yfirst/
 | a11y-list    | Ojus | Development  |  Ready needs a link |  |
 | a11y-image   |  not assigned | prototype (chris) | Not ready |  |
 | a11y-link   |  not assigned  | not started | Ready needs a link |  |
-| a11y-table   |  ??     | |  |  |
-| a11y-block-format   |  Manjesh     | |  | |
-| a11y-help   |  ??     | |  |   |
-| a11y-inline-style   |  ??     | |  |
-| a11y-checker   |  ??     | |  |
+| a11y-table   |  not assigned     | not started | Not ready |  |
+| a11y-block-format   |  Manjesh   | Ready for Review | Ready needs a link | Problems with blockquote feature |
+| a11y-help   |  not assigned  | prototype | Not ready |   |
+| a11y-inline-style   |  not assigned  | not started | Ready needs a link |
+| a11y-checker   |  not assigned | not started |  Not ready |   |
