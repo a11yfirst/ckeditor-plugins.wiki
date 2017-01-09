@@ -11,4 +11,8 @@ This is the link to the project website: https://publish.illinois.edu/a11yfirst/
 | a11y-list    | Ojus |   |   |
 | a11y-image   |  ??     | |  |
 | a11y-link   |  ??     | |  |
-
+| a11y-table   |  ??     | |  |
+| a11y-block-format   |  ??     | |  |
+| a11y-help   |  ??     | |  |
+| a11y-inline-style   |  ??     | |  |
+| a11y-checker   |  ??     | |  |
