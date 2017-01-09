@@ -16,3 +16,4 @@ This is the link to the project website: https://publish.illinois.edu/a11yfirst/
 | a11y-help   |  not assigned  | prototype | Not ready |   |
 | a11y-inline-style   |  not assigned  | not started | Ready needs a link |
 | a11y-checker   |  not assigned | not started |  Not ready |   |
+| a11y-insert-document | not assignned |  not started  | Not ready |  |
