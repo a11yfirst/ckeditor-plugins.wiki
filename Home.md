@@ -7,7 +7,7 @@ This is the link to the project website: https://publish.illinois.edu/a11yfirst/
 ## Plug-in Development
 | Plug-in       | Development | Status  | Design Links |
 | :------------- |:------------- | :-----|:----- |
-| a11y-heading  | Manjesh |   |   |
+| a11y-heading  | Manjesh |   |  https://github.com/a11yfirst/ckeditor-plugins/wiki/Heading-Feature  |
 | a11y-list    | Ojus |   |   |
 | a11y-image   |  ??     | |  |
 | a11y-link   |  ??     | |  |
