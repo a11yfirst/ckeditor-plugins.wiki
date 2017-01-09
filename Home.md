@@ -5,7 +5,7 @@ This is the link to the project website: https://publish.illinois.edu/a11yfirst/
 ![A11yFirst Toolbar Design](https://publish.illinois.edu/a11yfirst/files/2016/11/Screen-Shot-2016-11-30-at-11.43.51-AM.png)
 
 ## Plug-in Development
-| Plug-in       | Development | Status  | Design Resources | Comment |
+| Plug-in       | Development | Status  | Design Resources | Issues/Comments |
 | :------------- |:------------- | :-----|:----- |:----- |
 | a11y-heading  | Manjesh | Development  | Ready needs a link  | Investigating disabling menu options for menu items that should not be selected |
 | a11y-list    | Ojus | Development  |  Ready needs a link |  |
