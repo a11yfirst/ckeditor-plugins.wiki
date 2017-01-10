@@ -1,5 +1,5 @@
 ## Overview
-This wiki includes resources for developers working on plugins for the modified version of CKEditor being developed for A11y First project.
+This wiki includes resources for developers working on plugins for the modified version of CKEditor being developed for the A11y First project.
 
 Specifically, this document links to the feature specifications for each plugin, which in turn include visual information on layout, user interface controls, and behaviors.  
 
