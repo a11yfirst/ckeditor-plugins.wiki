@@ -35,15 +35,14 @@ There are currently no headings in the document. Menu displays only level 2 enab
 #### Example 2
 The closest previous heading has level 2. Menu displays level 2 and level 3 enabled.
 
-
 ## Task Descriptions
 
 ### Task #1 — Insert heading
 
 #### User Actions
 * Position cursor on a blank line within the document.
-* Select Heading menu (see Menu Behavior)
-* Select desired heading level
+* Select Heading menu button: menu is displayed (see Menu — Behavior)
+* Select desired heading level from menu
 * Type heading text and optionally press return to end heading block and start a new paragraph.
 
 #### Result
@@ -53,8 +52,8 @@ A new block of text formatted as a heading with the select level is created.
 
 #### User Actions
 * Position cursor at the beginning or end of, or within, a block of text.
-* Select Heading menu: Menu displays all possible heading levels (2 through 6) but only the available heading levels are enabled.
-* User selects desired heading level
+* Select Heading menu button: menu is displayed (see Menu — Behavior)
+* Select desired heading level from menu
 
 #### Result
 The block of text defined by the cursor location is converted to a heading element of the selected level.
