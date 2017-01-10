@@ -2,7 +2,7 @@
 This is the link to the project website: https://publish.illinois.edu/a11yfirst/
 
 ## Latest Toolbar Design
-![A11yFirst Toolbar Design](https://publish.illinois.edu/a11yfirst/files/2016/11/Screen-Shot-2016-11-30-at-11.43.51-AM.png)
+![A11yFirst Toolbar Design](https://github.com/a11yfirst/design-resources/blob/master/latest/toolbar.png)
 
 ## Plug-in Development
 | Plug-in       | Development | Status  | Design Resources | Issues/Comments |
