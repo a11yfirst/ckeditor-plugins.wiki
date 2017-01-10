@@ -4,7 +4,7 @@ Feature specifications are being implemented as modifications to the behavior of
 
 Plugin Specficiations:
 
-* [[Heading|Heading Plugin]]
+* [[Heading|Plugin: Heading]]
 * [[List|List Plugin]]
 * [[Link|Link Plugin]]
 * [[Image|Image Plugin]]
