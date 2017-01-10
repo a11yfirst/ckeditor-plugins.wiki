@@ -6,12 +6,22 @@ Heading levels should convey consistent structure in the document. In other word
 
 ## Task Descriptions
 
-### Task #1
-User wants to insert a heading, or convert an existing text block to a heading.
+### Task #1: Insert heading
 
-#### Actions
-* Select Heading menu
-* Menu displays all possible heading levels (2 through 6) but only the available heading levels are enabled.
+#### User Actions
+* Position cursor on a blank line within the document.
+* Select Heading menu: Menu displays all possible heading levels (2 through 6) but only the available heading levels are enabled.
+* Select desired heading level
+* Type heading text and optionally press return to end heading block and start a new paragraph.
+
+#### Result
+A new block of text formatted as a heading with the select level is created.
+
+### Task #2 Convert an existing text block to a heading
+
+#### User Actions
+* Position cursor at the beginning or end, or within a block of text.
+* Select Heading menu: * Menu displays all possible heading levels (2 through 6) but only the available heading levels are enabled.
 * User selects desired heading level
 
 #### Result
@@ -22,3 +32,8 @@ There are currently no headings in the document. Menu displays only level 2 enab
 
 #### Example 2
 The closest previous heading has level 2. Menu displays level 2 and level 3 enabled.
+
+### Task #2
+User want to convert an existing heading to a (non-heading) paragraph.
+
+#### Actions
