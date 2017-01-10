@@ -1,12 +1,12 @@
-## Overview
+## Introduction
 This wiki includes resources for developers working on plugins for the modified version of CKEditor being developed for the A11y First project.
 
 Specifically, this document links to the feature specifications for each plugin, which in turn include visual information on layout, user interface controls, and behaviors.  
 
-## Features/Plugins
-New features are being implemented as plugins that modify the behavior of CKEditor such that authors produce documents that are accessible to all users, including those with disabilities.
+## Features Overview
+New features are being implemented as **plugins** that modify the behavior of CKEditor such that authors produce documents that are accessible to all users, including those with disabilities.
 
-Typically, these new features either prompt users to provide accessibility information for particular components (e.g. images, tables) as they are being added to a document, and that typically lack such information, or guide users to insert elements with the proper semantics (e.g. heading, list), such that assistive technologies can convey relevant semantic information to users (e.g., "list with 7 items").
+Typically, these new features either prompt users to provide accessibility information for particular components (e.g. images, tables) as they are being added to the document, and which typically lack such information, or guide users to insert elements with the proper semantics (e.g. heading, list), such that assistive technologies can convey relevant semantic information to users (e.g., "list with 7 items").
 
 ## Plugin Specifications
 * [[Heading|Plugin: Heading]]
