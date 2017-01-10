@@ -5,9 +5,9 @@ Feature specifications are being implemented as modifications to the behavior of
 Plugin Specficiations:
 
 * [[Heading|Heading Plugin]]
-* List
-* Link
-* Image
-* Table
-* Other block formatted elements
+* [[List|List Plugin]]
+* [[Link|Link Plugin]]
+* [[Image|Image Plugin]]
+* [[Table|Table Plugin]]
+* Other block formatted elements[[Table|Table Plugin]]
 * [[A11y Checker|A11y Checker]]
