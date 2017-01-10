@@ -4,8 +4,8 @@ This is the link to the project website: https://publish.illinois.edu/a11yfirst/
 ## Latest Toolbar Design
 ![A11yFirst Toolbar Design](https://github.com/a11yfirst/design-resources/blob/master/latest/toolbar.png)
 
-## Plug-in Development
-| Plug-in       | Development | Status  | Design Resources | Issues/Comments |
+## Plugin Development
+| Plugin       | Development | Status  | Design Resources | Issues/Comments |
 | :------------- |:------------- | :-----|:----- |:----- |
 | a11y-heading  | Manjesh | Development  | Ready needs a link  | Investigating disabling menu options for menu items that should not be selected |
 | a11y-list    | Ojus | Development  |  Ready needs a link |  |
