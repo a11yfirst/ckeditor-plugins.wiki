@@ -17,7 +17,7 @@ When the menu button is activated it displays a menu
 
 ### Menu
 
-#### Contents (i.e. menu items)
+#### Menu items
 * Level 2
 * Level 3
 * Level 4
@@ -25,6 +25,16 @@ When the menu button is activated it displays a menu
 * Level 6
 * --------
 * Help
+
+#### Behavior
+When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.
+
+#### Example 1
+There are currently no headings in the document. Menu displays only level 2 enabled, i.e. it's the only available choice.
+
+#### Example 2
+The closest previous heading has level 2. Menu displays level 2 and level 3 enabled.
+
 
 ## Task Descriptions
 
@@ -48,13 +58,3 @@ A new block of text formatted as a heading with the select level is created.
 
 #### Result
 The block of text defined by the cursor location is converted to a heading element of the selected level.
-
-
-## Menu Behavior
-* When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.
-
-#### Example 1
-There are currently no headings in the document. Menu displays only level 2 enabled, i.e. it's the only available choice.
-
-#### Example 2
-The closest previous heading has level 2. Menu displays level 2 and level 3 enabled.
