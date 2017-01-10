@@ -4,6 +4,28 @@ The heading feature allows a user to either insert or convert an existing text b
 ## Accessibility Requirement
 Heading levels should convey consistent structure in the document. In other words, heading levels should be incremental and should not be skipped. 
 
+## User Interface Components
+
+### Menu Button
+
+#### Appearance
+* Label: Heading
+* To the right of the label: a down arrow to indicate that the button displays a menu when activated
+
+#### Behavior
+When the menu button is activated it displays a menu
+
+### Menu
+
+#### Contents (i.e. menu items)
+* Level 2
+* Level 3
+* Level 4
+* Level 5
+* Level 6
+* --------
+* Help
+
 ## Task Descriptions
 
 ### Task #1 — Insert heading
@@ -27,16 +49,6 @@ A new block of text formatted as a heading with the select level is created.
 #### Result
 The block of text defined by the cursor location is converted to a heading element of the selected level.
 
-## Menu Button
-* Label: Heading
-* The menu button will also display a down arrow to indicate that it displays a menu when activated.
-
-## Menu Contents
-* Level 2
-* Level 3
-* Level 4
-* Level 5
-* Level 6
 
 ## Menu Behavior
 * When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.
