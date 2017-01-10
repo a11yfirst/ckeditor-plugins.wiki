@@ -37,7 +37,7 @@ The closest previous heading has level 2. Menu displays level 2 and level 3 enab
 
 ## Task Descriptions
 
-### Task #1 — Insert heading
+### Task 1 — Insert heading
 
 #### User Actions
 * Position cursor on a blank line within the document.
@@ -48,7 +48,7 @@ The closest previous heading has level 2. Menu displays level 2 and level 3 enab
 #### Result
 A new block of text formatted as a heading with the select level is created.
 
-### Task #2 — Convert an existing text block to a heading
+### Task 2 — Convert an existing text block to a heading
 
 #### User Actions
 * Position cursor at the beginning or end of, or within, a block of text.
@@ -57,3 +57,12 @@ A new block of text formatted as a heading with the select level is created.
 
 #### Result
 The block of text defined by the cursor location is converted to a heading element of the selected level.
+
+### Task 3 — Get help on adding headings to a document
+
+#### User Actions
+* Select Heading menu button: menu is displayed
+* Select Help from menu
+
+#### Result
+A dialog box is displayed that contains help documentation for the Heading feature.
