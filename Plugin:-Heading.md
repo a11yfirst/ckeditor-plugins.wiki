@@ -32,7 +32,7 @@ When the menu button is activated it displays a menu
 When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.
 
 #### Example 1
-There are currently no headings in the document. Menu displays only ```Level 2`` enabled, i.e. it's the only available choice.
+There are currently no headings in the document. Menu displays only ```Level 2``` enabled, i.e. it's the only available choice.
 
 #### Example 2
 The closest previous heading has level 2. Menu displays ```Level 2``` and ```Level 3``` enabled.
@@ -48,7 +48,7 @@ The closest previous heading has level 3. Menu displays ```Level 2```, ```Level 
 * Position cursor on a blank line within the document.
 * Select ```Heading``` menu button: menu is displayed (see Menu — Behavior)
 * Select desired heading level from menu
-* Type heading text and optionally press return to end heading block and start a new paragraph.
+* Type heading text and optionally press ```return``` to end heading block and start a new paragraph.
 
 #### Result
 A new block of text formatted as a heading with the select level is created.
