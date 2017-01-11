@@ -32,10 +32,13 @@ When the menu button is activated it displays a menu
 When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.
 
 #### Example 1
-There are currently no headings in the document. Menu displays only level 2 enabled, i.e. it's the only available choice.
+There are currently no headings in the document. Menu displays only ```Level 2`` enabled, i.e. it's the only available choice.
 
 #### Example 2
-The closest previous heading has level 2. Menu displays level 2 and level 3 enabled.
+The closest previous heading has level 2. Menu displays ```Level 2``` and ```Level 3``` enabled.
+
+#### Example 3
+The closest previous heading has level 3. Menu displays ```Level 2```, ```Level 3``` and ```Level 4``` enabled.
 
 ## Task Descriptions
 
@@ -43,7 +46,7 @@ The closest previous heading has level 2. Menu displays level 2 and level 3 enab
 
 #### User Actions
 * Position cursor on a blank line within the document.
-* Select Heading menu button: menu is displayed (see Menu — Behavior)
+* Select ```Heading``` menu button: menu is displayed (see Menu — Behavior)
 * Select desired heading level from menu
 * Type heading text and optionally press return to end heading block and start a new paragraph.
 
@@ -54,7 +57,7 @@ A new block of text formatted as a heading with the select level is created.
 
 #### User Actions
 * Position cursor at the beginning or end of, or within, a block of text.
-* Select Heading menu button: menu is displayed (see Menu — Behavior)
+* Select ```Heading``` menu button: menu is displayed (see Menu — Behavior)
 * Select desired heading level from menu
 
 #### Result
@@ -64,7 +67,7 @@ The block of text defined by the cursor location is converted to a heading eleme
 
 #### User Actions
 * Position cursor at the beginning or end of, or within, a heading block.
-* Select Heading menu button: menu is displayed (see Menu — Behavior)
+* Select ```Heading``` menu button: menu is displayed (see Menu — Behavior)
 * Select ```Remove format``` from menu
 
 #### Result
@@ -73,8 +76,8 @@ The block of text defined by the cursor location is converted from a heading ele
 ### Task 4 — Get help on adding headings to a document
 
 #### User Actions
-* Select Heading menu button: menu is displayed
-* Select Help from menu
+* Select ```Heading``` menu button: menu is displayed
+* Select ```Help``` from menu
 
 #### Result
 A dialog box is displayed that contains help documentation for the Heading feature.
