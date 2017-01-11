@@ -9,7 +9,7 @@ Heading levels should convey consistent structure in the document. In other word
 ### 1. Menu Button
 
 #### Appearance
-* Label: Heading
+* Label: ```Heading```
 * To the right of the label: a down arrow to indicate that the button displays a menu when activated
 
 #### Behavior
