@@ -18,15 +18,15 @@ When the menu button is activated it displays a menu
 ### 2. Menu
 
 #### Menu items
-* Level 2
-* Level 3
-* Level 4
-* Level 5
-* Level 6
+* ```Level 2```
+* ```Level 3```
+* ```Level 4```
+* ```Level 5```
+* ```Level 6```
 * --------
-* Remove format
+* ```Remove format```
 * --------
-* Help
+* ```Help```
 
 #### Behavior
 When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.
