@@ -31,7 +31,7 @@ When the menu button is activated it displays a menu
 When the menu button is activated, the menu it displays the items enumerated above, but only those that are valid in the current context (determined by cursor location).
 
 #### Example 1
-User positions cursor on a blank line. Menu displays all items listed above, but only ```Numbered list``` and ```Bulleted list``` are enabled.
+User positions cursor on a blank line. Menu displays all items listed above, but items ```Increase indentation``` and ```Decrease indentation``` are disabled, since there are no list items in the current context.
 
 #### Example 2
 The closest previous heading has level 2. Menu displays level 2 and level 3 enabled.
