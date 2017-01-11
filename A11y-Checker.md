@@ -1,4 +1,4 @@
 ## Goal:
 Allows checking of an entire document in terms of accessibility. One reason this is important, is that guiding users based on the current context (for example the cursor position) can not always guarantee that the remainder of the document follows the accessibility requirements. For example, heading levels can be checked from the beginning of the document to the current context, and users can be guided to insert a heading of the proper level. However, what follows may or may not be consistent with respect to the new heading.
 
-
+Note: Our A11y Checker will provide results categorized by the web accessibility rule categories developed by the OpenAjax Alliance and as used by FAE and AInspector Sidebar. These correspond to the mental model that developers and authors have when creating or working with structured documents. Examples of these categories are: headings, lists, tables, images, links, etc.
