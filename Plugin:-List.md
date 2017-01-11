@@ -1,15 +1,15 @@
 ## Overview
-The list feature allows a user to either insert or convert one or more existing text blocks to a list element, or conversely to convert an existing set of list elements to plain paragraphs. It also provides help documentation on working with list.
+The list feature allows a user to either insert a list or convert one or more existing contiguous paragraphs to a list. Conversely, it allows a user to convert an existing list to a sequence of plain paragraphs. It also provides help documentation on working with lists.
 
 ## Accessibility Requirement
-Lists should convey iterative structures in the document. List items can be indented, but indentation levels should be consistent throughout a given list. Namely, the first item (or set of items) in a list may not be indented, whereas subsequent items may be, but only by one indentation level.
+Lists should convey iterative structures in the document. List items may be indented, but indentation levels should be consistent throughout a given list. Namely, the first item (or set of items) in a list may not be indented, whereas subsequent items may be, but only by one indentation level.
 
 ## User Interface Components
 
 ### 1. Menu Button
 
 #### Appearance
-* Label: List
+* Label: ```List```
 * To the right of the label: a down arrow to indicate that the button displays a menu when activated
 
 #### Behavior
@@ -28,10 +28,10 @@ When the menu button is activated it displays a menu
 * ```Help```
 
 #### Behavior
-When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.
+When the menu button is activated, the menu it displays the items enumerated above, but only those that are valid in the current context (determined by cursor location).
 
 #### Example 1
-There are currently no headings in the document. Menu displays only level 2 enabled, i.e. it's the only available choice.
+User positions cursor on a blank line. Menu displays all items listed above, but only ```Numbered list``` and ```Bulleted list``` are enabled.
 
 #### Example 2
 The closest previous heading has level 2. Menu displays level 2 and level 3 enabled.
