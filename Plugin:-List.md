@@ -18,11 +18,10 @@ When the menu button is activated it displays a menu
 ### 2. Menu
 
 #### Menu items
-* ```Level 2```
-* ```Level 3```
-* ```Level 4```
-* ```Level 5```
-* ```Level 6```
+* ```Numbered list```
+* ```Bulleted list```
+* ```Decrease indentation```
+* ```Increase indentation```
 * --------
 * ```Remove format```
 * --------
