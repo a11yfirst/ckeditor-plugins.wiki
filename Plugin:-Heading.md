@@ -6,7 +6,7 @@ Heading levels should convey consistent structure in the document. In other word
 
 ## User Interface Components
 
-### Menu Button
+### 1. Menu Button
 
 #### Appearance
 * Label: Heading
@@ -15,7 +15,7 @@ Heading levels should convey consistent structure in the document. In other word
 #### Behavior
 When the menu button is activated it displays a menu
 
-### Menu
+### 2. Menu
 
 #### Menu items
 * Level 2
@@ -60,7 +60,17 @@ A new block of text formatted as a heading with the select level is created.
 #### Result
 The block of text defined by the cursor location is converted to a heading element of the selected level.
 
-### Task 3 — Get help on adding headings to a document
+### Task 3 — Remove heading format from existing heading
+
+#### User Actions
+* Position cursor at the beginning or end of, or within, a heading block.
+* Select Heading menu button: menu is displayed (see Menu — Behavior)
+* Select ```Remove format``` level from menu
+
+#### Result
+The block of text defined by the cursor location is converted from a heading element to a plain paragraph.
+
+### Task 4 — Get help on adding headings to a document
 
 #### User Actions
 * Select Heading menu button: menu is displayed
