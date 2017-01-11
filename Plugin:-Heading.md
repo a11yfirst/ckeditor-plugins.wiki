@@ -24,6 +24,8 @@ When the menu button is activated it displays a menu
 * Level 5
 * Level 6
 * --------
+* Remove format
+* --------
 * Help
 
 #### Behavior
