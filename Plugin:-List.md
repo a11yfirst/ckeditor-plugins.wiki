@@ -20,8 +20,8 @@ When the menu button is activated it displays a menu
 #### Menu items
 * ```Numbered list```
 * ```Bulleted list```
-* ```Decrease indentation```
 * ```Increase indentation```
+* ```Decrease indentation```
 * --------
 * ```Remove format```
 * --------
