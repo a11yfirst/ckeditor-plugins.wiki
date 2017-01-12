@@ -58,7 +58,9 @@ An indented (at the top level) bullet or number is created, and the cursor is po
 #### Result
 The block of text defined by the cursor location is converted to a list item of the selected style.
 
-### Task 3 — Remove list format from existing list
+### Task 3 — Convert a series of contiguous paragraphs to a list
+
+### Task 4 — Remove list format from existing list
 
 #### User Actions
 * Position cursor at the beginning or end of, or within, a list item.
@@ -70,7 +72,7 @@ The block of text defined by the cursor location is converted from a list item t
 
 NOTE: Describe behavior as it acts upon a set of list items.
 
-### Task 4 — Get help on adding lists to a document
+### Task 5 — Get help on adding lists to a document
 
 #### User Actions
 * Select List menu button: menu is displayed
