@@ -28,52 +28,53 @@ When the menu button is activated it displays a menu
 * ```Help```
 
 #### Behavior
-When the menu button is activated, the menu it displays the items enumerated above, but only those that are valid in the current context (determined by cursor location).
+When the menu button is activated, the menu displays the items enumerated above, but only those that are valid in the current context (determined by cursor location) are enabled.
 
 #### Example 1
-User positions cursor on a blank line. Menu displays all items listed above, but items ```Increase indentation``` and ```Decrease indentation``` are disabled, since there are no list items in the current context.
+User positions cursor on a blank line. The menu displays all items listed above, but items ```Increase indentation``` and ```Decrease indentation``` are disabled, since there are no list items in the current context, and ```Remove format``` is also disabled, since the cursor context is a blank line, and not a list.
 
 #### Example 2
-The closest previous heading has level 2. Menu displays level 2 and level 3 enabled.
+User positions cursor on the first list item of a bulleted list. The menu displays all items listed above, but the items ```Bulleted list```, ```Increase indentation``` and ```Decrease indentation``` are disabled.
 
 ## Task Descriptions
 
-### Task 1 — Insert heading
+### Task 1 — Insert list
 
 #### User Actions
 * Position cursor on a blank line within the document.
-* Select Heading menu button: menu is displayed (see Menu — Behavior)
-* Select desired heading level from menu
-* Type heading text and optionally press return to end heading block and start a new paragraph.
+* Select List menu button: menu is displayed (see Menu — Behavior)
+* Select desired list style from menu.
 
 #### Result
-A new block of text formatted as a heading with the select level is created.
+An indented (at the top level) bullet or number is created, and the cursor is positioned at the beginning of the new list item.
 
-### Task 2 — Convert an existing text block to a heading
+### Task 2 — Convert an existing text block to a list
 
 #### User Actions
 * Position cursor at the beginning or end of, or within, a block of text.
-* Select Heading menu button: menu is displayed (see Menu — Behavior)
-* Select desired heading level from menu
+* Select List menu button: menu is displayed (see Menu — Behavior)
+* Select desired list style from menu
 
 #### Result
-The block of text defined by the cursor location is converted to a heading element of the selected level.
+The block of text defined by the cursor location is converted to a list item of the selected style.
 
-### Task 3 — Remove heading format from existing heading
+### Task 3 — Remove list format from existing list
 
 #### User Actions
-* Position cursor at the beginning or end of, or within, a heading block.
-* Select Heading menu button: menu is displayed (see Menu — Behavior)
+* Position cursor at the beginning or end of, or within, a list item.
+* Select List menu button: menu is displayed (see Menu — Behavior)
 * Select ```Remove format``` from menu
 
 #### Result
-The block of text defined by the cursor location is converted from a heading element to a plain paragraph.
+The block of text defined by the cursor location is converted from a list item to a plain paragraph.
 
-### Task 4 — Get help on adding headings to a document
+NOTE: Describe behavior as it acts upon a set of list items.
+
+### Task 4 — Get help on adding lists to a document
 
 #### User Actions
-* Select Heading menu button: menu is displayed
+* Select List menu button: menu is displayed
 * Select Help from menu
 
 #### Result
-A dialog box is displayed that contains help documentation for the Heading feature.
+A dialog box is displayed that contains help documentation for the List feature.
