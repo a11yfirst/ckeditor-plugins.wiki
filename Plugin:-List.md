@@ -2,7 +2,7 @@
 The list feature allows a user to either insert a list or convert one or more existing contiguous paragraphs to a list. Conversely, it allows a user to convert an existing list to a sequence of plain paragraphs. It also provides help documentation on working with lists.
 
 ## Accessibility Requirement
-Lists should convey iterative structures in the document. List items may be indented, but indentation levels should be consistent throughout a given list. Namely, the first item (or set of items) in a list may not be indented, whereas subsequent items may be, but only by one indentation level.
+Lists should convey iterative structures in the document. List items may be indented, but indentation levels should be consistent throughout a given list. Namely, the first item (or set of items) in a list may not be indented, whereas subsequent items may be, but only by one indentation level relative to the preceding list item.
 
 ## User Interface Components
 
