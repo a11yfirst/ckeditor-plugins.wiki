@@ -31,10 +31,10 @@ When the menu button is activated it displays a menu
 When the menu button is activated, the menu displays the items enumerated above, but only those that are valid in the current context (determined by cursor location) are enabled.
 
 #### Example 1
-User positions cursor on a blank line. The menu displays all items listed above, but items ```Increase indentation``` and ```Decrease indentation``` are disabled, since there are no list items in the current context, and ```Remove format``` is also disabled, since the cursor context is a blank line, and not a list.
+User positions cursor on a blank line and then activates the ```List``` menu button. The menu displays all items listed above, but items ```Increase indentation``` and ```Decrease indentation``` are disabled, since there are no list items in the current context, and ```Remove format``` is also disabled, since the cursor context is a blank line, and not a list.
 
 #### Example 2
-User positions cursor on the first list item of a bulleted list. The menu displays all items listed above, but the items ```Bulleted list```, ```Increase indentation``` and ```Decrease indentation``` are disabled.
+User positions cursor on the first list item of a bulleted list and then activates the ```List``` menu button. The menu displays all items listed above, but the items ```Bulleted list```, ```Increase indentation``` and ```Decrease indentation``` are disabled.
 
 ## Task Descriptions
 
