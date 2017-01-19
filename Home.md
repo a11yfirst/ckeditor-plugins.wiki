@@ -8,7 +8,7 @@ This is the link to the project website: https://publish.illinois.edu/a11yfirst/
 | Plugin       | Developer | Status  | Design Resources | Issues/Comments |
 | :------------- |:------------- | :-----|:----- |:----- |
 | a11y-heading  | Manjesh | Development  | [[Plugin: Heading|Plugin: Heading]]  | Investigating disabling menu options for menu items that should not be selected |
-| a11y-list    | Ojus | Development  |  [Plugin: List|Plugin: List]] |  |
+| a11y-list    | Ojus | Development  |  [[Plugin: List|Plugin: List]] |  |
 | a11y-image   |  not assigned | prototype (chris) | Not ready |  |
 | a11y-link   |  not assigned  | not started | Ready needs a link |  |
 | a11y-table   |  not assigned     | not started | Not ready |  |
