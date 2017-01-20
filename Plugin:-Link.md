@@ -1,3 +1,20 @@
-Missing functionality: CKEditor allows user to create link with empty Display Text field: defaults to the URL for Display Text.
+## Overview
+
+This plugin will utilize the built-in user interface components that CKEditor provides for links.
+
+Specifically, the A11y First toolbar will include three buttons relating to links:
+1. Link: insert or convert selected text to link
+1. Unlink: convert selected link to non-link text
+1. Anchor: insert or convert selected text to in-page anchor
+
+## Missing functionality
+
+By default, CKEditor allows the user to create a link with an empty Display Text field. When this occurs, CKEditor uses the URL specified for the link as the Display Text.
+
+The modification we are proposing is to check for an empty Display Text field in the Link dialog, and when detected, warn the user with a Warning dialog that contains the following:
+
+
+
+
 
 Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
