@@ -22,6 +22,6 @@ The modification we are proposing is to check for an empty Display Text field in
 
 ### Warning dialog functionality
 1. When the user chooses ```Add text to input field``` and selects ```OK```, the focus is placed in the ```Display Text``` input field of the ```Link``` dialog.
-1. When the user chooses ```Use URL as display text``` and selects ```OK```, 
+1. When the user chooses ```Use URL as display text``` and selects ```OK```, the URL is copied into the ```Display Text``` input field of the ```Link``` dialog, and the dialog is closed.
 
 Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
