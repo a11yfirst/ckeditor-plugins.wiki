@@ -6,15 +6,15 @@
 ### Menu
 
 Menu items:
-* Blockquote
-* Code block
-* Event
---------
-* Remove format
---------
-* Help
+* ```Blockquote```
+* ```Code block```
+* ```Event```
+```--------```
+```* Remove format```
+```--------```
+```* Help```
 
 ### Functionality
-* Blockquote: use CKEditor functionality
-* Code block: use CKEditor functionality
-* Event: custom block format: use a "template"?
+* ```Blockquote```: use CKEditor functionality
+* ```Code block```: use CKEditor functionality
+* ```Event```: custom block format: use a "template"?
