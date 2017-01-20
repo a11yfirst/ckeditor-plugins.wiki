@@ -18,6 +18,10 @@ The modification we are proposing is to check for an empty Display Text field in
 * Message: ```The Display Text input field for the link is empty.```
 * Radio button (1 of 2): ```Add text to input field```
 * Radio button (2 of 2): ```Use URL as display text```
+* ```OK``` button
 
+### Warning dialog functionality
+1. When the user chooses ```Add text to input field``` and selects ```OK```, the focus is placed in the ```Display Text``` input field of the ```Link``` dialog.
+1. When the user chooses ```Use URL as display text``` and selects ```OK```, 
 
 Note: CKEditor has an Advanced tab in its Link dialog that we will not use.
