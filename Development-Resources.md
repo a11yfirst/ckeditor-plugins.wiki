@@ -4,3 +4,10 @@ Plugin Assignment(Due by Jan 9, 2017)
 * Manjesh - Heading/Block Format
 * Ojus - List
 
+Design specification(Due by Feb 2, 2017)
+* link
+* block format
+* image
+* inline-style
+
+
