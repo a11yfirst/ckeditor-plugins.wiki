@@ -3,6 +3,7 @@
 This plugin will utilize the built-in user interface components that CKEditor provides for links.
 
 Specifically, the A11y First toolbar will include three buttons relating to links:
+
 1. Link: insert or convert selected text to link
 1. Unlink: convert selected link to non-link text
 1. Anchor: insert or convert selected text to in-page anchor
