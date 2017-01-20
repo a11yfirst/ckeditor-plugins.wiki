@@ -1,6 +1,6 @@
 ## Overview
 
-This plugin will utilize the built-in user interface components that CKEditor provides for links.
+The Link plugin will utilize the built-in user interface components that CKEditor provides for links.
 
 Specifically, the A11y First toolbar will include three buttons relating to links:
 
