@@ -10,9 +10,9 @@ Menu items:
 * ```Code block```
 * ```Event```
 ```--------```
-```* Remove format```
+* ```Remove format```
 ```--------```
-```* Help```
+* ```Help```
 
 ### Functionality
 * ```Blockquote```: use CKEditor functionality
