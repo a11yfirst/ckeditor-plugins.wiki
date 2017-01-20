@@ -11,7 +11,7 @@ Menu items:
 * ```Event```
 * ```--------```
 * ```Remove format```
-```--------```
+* ```--------```
 * ```Help```
 
 ### Functionality
