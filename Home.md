@@ -6,15 +6,15 @@ Full featured CKEditor demo in the project site: http://a11yfirst.library.illino
 ![A11yFirst Toolbar Design](https://github.com/a11yfirst/design-resources/blob/master/latest/toolbar.png)
 
 ## Plugin Development
-| Plugin       | Developer | Status  | Due Date | Design Resources | Issues/Comments |
+| Plugin       | Developer | Development Status  | Due Date | Design Resources | Design Status | Issues/Comments |
 | :------------- |:------------- | :-----| :-----|:----- |:----- |
-| a11y-heading  | Ojus | prototype |  | [[Plugin: Heading|Plugin: Heading]]  | Headings 1-6 can currently be enabled on testing |
-| a11y-list    | Ojus | Development  |  | [[Plugin: List|Plugin: List]] |  |
-| a11y-image   |  not assigned | prototype (chris) | | Not ready |  |
-| a11y-link   |  Ojus  | protoype | | [[Plugin: Link|Plugin: Link]] | Working on link buttons as shown in concept--may have working model |
-| a11y-table   |  not assigned     | not started | | Not ready |  |
-| a11y-block-format   |  Haaris   | Ready for Review | | [[Plugin: Block Format | Plugin: Block Format]] | Problems with blockquote feature |
-| a11y-help   |  not assigned  | prototype | | Not ready |   |
-| a11y-inline-style   |  Ojus  | not started | | Ready needs a link |
-| a11y-checker   |  not assigned | not started |  | Not ready |   |
-| a11y-insert-document | not assignned |  not started  | | Not ready |  |
+| a11y-heading  | Ojus | prototype |  | [[Plugin: Heading|Plugin: Heading]]  | | Headings 1-6 can currently be enabled on testing |
+| a11y-list    | Ojus | Development  |  | [[Plugin: List|Plugin: List]] |  |  |
+| a11y-image   |  not assigned | prototype (chris) | | Not ready |  |  |
+| a11y-link   |  Ojus  | protoype | | [[Plugin: Link|Plugin: Link]] | | Working on link buttons as shown in concept--may have working model |
+| a11y-table   |  not assigned     | not started | | Not ready |  |  |
+| a11y-block-format   |  Haaris   | Ready for Review | | [[Plugin: Block Format | Plugin: Block Format]] | Problems with blockquote feature |  |
+| a11y-help   |  not assigned  | prototype | | Not ready |   |  |
+| a11y-inline-style   |  Ojus  | not started | |  | Ready needs a link |
+| a11y-checker   |  not assigned | not started |  | Not ready |  |  |
+| a11y-insert-document | not assignned |  not started  | | Not ready |  |  |
