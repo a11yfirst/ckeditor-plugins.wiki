@@ -7,7 +7,7 @@ Full featured CKEditor demo in the project site: http://a11yfirst.library.illino
 
 ## Plugin Development
 | Plugin       | Developer | Development Status  | Due Date | Design Resources | Design Status | Issues/Comments |
-| :------------- |:------------- | :-----| :-----|:----- |:----- |
+| :------------- |:------------- | :-----| :-----|:----- |:----- |:----- |
 | a11y-heading  | Ojus | prototype |  | [[Plugin: Heading|Plugin: Heading]]  | | Headings 1-6 can currently be enabled on testing |
 | a11y-list    | Ojus | Development  |  | [[Plugin: List|Plugin: List]] |  |  |
 | a11y-image   |  not assigned | prototype (chris) | | Not ready |  |  |
