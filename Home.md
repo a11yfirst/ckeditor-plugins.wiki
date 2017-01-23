@@ -11,7 +11,7 @@ Full featured CKEditor demo in the project site: http://a11yfirst.library.illino
 | a11y-heading  | Manjesh | Development  | [[Plugin: Heading|Plugin: Heading]]  | Investigating disabling menu options for menu items that should not be selected |
 | a11y-list    | Ojus | Development  |  [[Plugin: List|Plugin: List]] |  |
 | a11y-image   |  not assigned | prototype (chris) | Not ready |  |
-| a11y-link   |  not assigned  | not started | [[Plugin: Link|Plugin: Link]] |  |
+| a11y-link   |  Ojus  | protoype | [[Plugin: Link|Plugin: Link]] | Working on link buttons as shown in concept--may have working model |
 | a11y-table   |  not assigned     | not started | Not ready |  |
 | a11y-block-format   |  Manjesh   | Ready for Review | [[Plugin: Block Format | Plugin: Block Format]] | Problems with blockquote feature |
 | a11y-help   |  not assigned  | prototype | Not ready |   |
