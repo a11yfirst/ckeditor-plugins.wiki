@@ -14,7 +14,7 @@ Full featured CKEditor demo in the project site: http://a11yfirst.library.illino
 | a11y-link   |  Ojus  | protoype | | [[Plugin: Link|Plugin: Link]] |  |  |  Working on link buttons as shown in concept--may have working model |
 | a11y-table   |  not assigned     | not started | | Not ready |  |  |
 | a11y-block-format   |  Haaris   | Ready for Review | | [[Plugin: Block Format | Plugin: Block Format]] |  | Problems with blockquote feature |  
-| a11y-help   |  not assigned  | prototype | | Not ready |   |  |
-| a11y-inline-style   |  Ojus  | not started |  |  | Ready needs a link |
+| a11y-help   |  not assigned  | prototype |  | Not ready |   |  |
+| a11y-inline-style   |  Ojus  | not started |   |   |  | Ready needs a link |
 | a11y-checker   |  not assigned | not started |  | Not ready |  |  |
 | a11y-insert-document | not assignned |  not started  | | Not ready |  |  |
