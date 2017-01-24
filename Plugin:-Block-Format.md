@@ -19,3 +19,4 @@ Menu items:
 * ```Blockquote```: use CKEditor functionality
 * ```Code block```: use CKEditor functionality
 * ```Event```: custom block format: use a "template"?
+* ```Citation```: custom block format: use a "template"? Which styles for citations?
