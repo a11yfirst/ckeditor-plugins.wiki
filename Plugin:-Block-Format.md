@@ -34,4 +34,4 @@ Menu items:
 
 ### Resources
 
-* [[Content Templates | http://ckeditor.com/addon/templates
+* [[Content Templates | http://ckeditor.com/addon/templates]]
