@@ -29,4 +29,5 @@ Menu items:
 
 #### Citation
 * custom block format: use a "template"
+* requires custom dialog to collect information
 * which styles for citations?
