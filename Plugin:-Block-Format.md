@@ -1,7 +1,7 @@
 ### UI Components
 
 #### Menu button
-* Label: Block Format
+* Label: ```Block Format```
 
 ### Menu
 
@@ -16,7 +16,17 @@ Menu items:
 * ```Help```
 
 ### Functionality
-* ```Blockquote```: use CKEditor functionality
-* ```Code block```: use CKEditor functionality
-* ```Event```: custom block format: use a "template"?
-* ```Citation```: custom block format: use a "template"? Which styles for citations?
+
+#### Blockquote
+* use CKEditor functionality
+
+#### Code block
+* use CKEditor functionality
+
+#### Event
+* custom block format: use a "template"
+* requires custom dialog to collect information
+
+#### Citation
+* custom block format: use a "template"
+* which styles for citations?
