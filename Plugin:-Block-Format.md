@@ -3,7 +3,7 @@
 #### Menu button
 * Label: ```Block Format```
 
-### Menu
+#### Menu
 
 Menu items:
 * ```Blockquote```
