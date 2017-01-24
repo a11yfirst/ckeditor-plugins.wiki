@@ -9,6 +9,7 @@ Menu items:
 * ```Blockquote```
 * ```Code block```
 * ```Event```
+* ```Citation```
 * ```--------```
 * ```Remove format```
 * ```--------```
