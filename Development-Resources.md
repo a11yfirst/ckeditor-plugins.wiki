@@ -1,8 +1,7 @@
 Welcome to the ckeditor-plugins wiki!
 
-Plugin Assignment(Due by Jan 9, 2017)
-* Haaris - Block Format
-* Ojus - List
+## Moving an Item from a button to a RichCombo Box
+* 
 
 
 
