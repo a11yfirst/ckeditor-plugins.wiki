@@ -15,6 +15,9 @@ Menu items:
 * ```--------```
 * ```Help```
 
+### Behavior
+* If the current context is already formatted as one of the menu options, that menu item should be checked and the ```Remove format``` item should be enabled. Otherwise, the ```Remove format``` item should be disabled.
+
 ### Functionality
 
 #### Blockquote
