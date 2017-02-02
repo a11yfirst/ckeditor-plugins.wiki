@@ -28,7 +28,7 @@ This plugin is similar in form and functionality to the [Format](http://ckeditor
 * use CKEditor functionality from [Blockquote](http://ckeditor.com/addon/blockquote) plugin
 
 ##### Code snippet
-* use CKEditor functionality from [Code snippet](http://ckeditor.com/addon/codesnippet)
+* use CKEditor functionality from [Code snippet](http://ckeditor.com/addon/codesnippet) plugin
 
 ##### Event
 * custom block format: use a "template"
