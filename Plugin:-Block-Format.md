@@ -1,11 +1,11 @@
-### UI Components
+## UI Components
 
-#### Menu button
+### Menu Button
 * Label: ```Block Format```
 
-#### Menu
+### Menu
 
-Menu items:
+#### Menu items
 * ```Blockquote```
 * ```Code block```
 * ```Event```
@@ -15,22 +15,22 @@ Menu items:
 * ```--------```
 * ```Help```
 
-### Behavior
+#### Behavior
 * If the current context is already formatted as one of the menu options, that menu item should be checked and the ```Remove format``` item should be enabled. Otherwise, the ```Remove format``` item should be disabled.
 
-### Functionality
+#### Functionality
 
-#### Blockquote
+##### Blockquote
 * use CKEditor functionality
 
-#### Code block
+##### Code block
 * use CKEditor functionality
 
-#### Event
+##### Event
 * custom block format: use a "template"
 * requires custom dialog to collect information
 
-#### Citation
+##### Citation
 * custom block format: use a "template"
 * requires custom dialog to collect information
 * which styles for citations?
