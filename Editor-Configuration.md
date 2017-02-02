@@ -1,4 +1,4 @@
-## Custom Builder
+## Using CKBuilder
 
 Use the Standard configuration as starting point.
 
