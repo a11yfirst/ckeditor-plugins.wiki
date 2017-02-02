@@ -16,3 +16,31 @@ Typically, these new features either prompt authors to provide accessibility inf
 * [[Table|Plugin: Table]]
 * [[Block Format|Plugin: Block Format]]
 * [[A11y Checker|A11y Checker]]
+
+## Plugins of Interest from CKSource
+* Accessibility Checker (can use the engine of your choice)
+* Balloon Panel (used in Accessibility Checker)
+* Basic Styles
+* Blockquote
+* Code Snippet
+* Content Templates
+* Dropdown menu manager
+* Editor Toolbar
+* Find / Replace (later)
+* Indent List
+* Language
+* List Style (later)
+* Menu Button
+* Menu
+* Panel Button
+* Show Blocks
+* Special Characters
+
+## Third-party Plugins
+* Fixed toolbar on top
+* Format buttons
+* List Block ?
+* Placeholder
+* Remove Format
+* Scribens
+* Tab Key Handling (table cell navigation)
