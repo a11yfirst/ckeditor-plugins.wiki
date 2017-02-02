@@ -1,3 +1,7 @@
+## Notes
+
+This plugin is similar in form and functionality to the [Format](http://ckeditor.com/addon/format) plugin.
+
 ## Overview
 The heading feature allows a user to either insert or convert an existing text block as a heading element, or conversely to convert an existing heading element to a plain paragraph. It also provides help documentation on working with headings.
 
