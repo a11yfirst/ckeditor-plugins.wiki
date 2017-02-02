@@ -1,4 +1,4 @@
-## Using CKBuilder
+## Using [CKBuilder](http://ckeditor.com/builder)
 
 Use the Standard configuration as starting point.
 
