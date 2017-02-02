@@ -1,0 +1,14 @@
+## Custom Builder
+
+Use the Standard configuration as starting point.
+
+### Additional plugins
+* Accessibility Checker
+* Code Snippet
+* Content Templates
+* Dropdown menu manager
+* Find / Replace (later)
+* Language
+* List Style (later)
+* Panel Button ?
+* Show Blocks
