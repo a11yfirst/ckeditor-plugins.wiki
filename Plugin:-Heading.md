@@ -30,7 +30,7 @@ When the menu button is activated it displays a menu
 
 #### Behavior
 * When the menu button is activated, the menu it displays contains all possible heading levels (2 through 6) but only the available heading levels are enabled.
-* Also, if the current context (based on cursor position) is an existing heading, the menu item corresponding to its level should be checked.
+* Also, if the current context (based on cursor position or unambiguous selection) is an existing heading, the menu item corresponding to its level should be checked.
 
 #### Example 1
 There are currently no headings in the document. Menu displays only ```Level 2``` enabled, i.e. it's the only available choice.
