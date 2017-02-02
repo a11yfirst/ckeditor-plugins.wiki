@@ -11,7 +11,7 @@ This plugin is similar in form and functionality to the [Format](http://ckeditor
 
 #### Menu items
 * ```Blockquote```
-* ```Code block```
+* ```Code snippet```
 * ```Event```
 * ```Citation```
 * ```--------```
@@ -25,10 +25,10 @@ This plugin is similar in form and functionality to the [Format](http://ckeditor
 #### Functionality
 
 ##### Blockquote
-* use CKEditor functionality
+* use CKEditor functionality from [Blockquote](http://ckeditor.com/addon/blockquote) plugin
 
-##### Code block
-* use CKEditor functionality
+##### Code snippet
+* use CKEditor functionality from [Code snippet](http://ckeditor.com/addon/codesnippet)
 
 ##### Event
 * custom block format: use a "template"
