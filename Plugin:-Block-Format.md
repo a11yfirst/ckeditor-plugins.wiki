@@ -1,3 +1,7 @@
+## Notes
+
+This plugin is similar in form and functionality to the [Format](http://ckeditor.com/addon/format) plugin.
+
 ## UI Components
 
 ### Menu Button
