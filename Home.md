@@ -1,6 +1,5 @@
 
 This is the link to the project website: https://publish.illinois.edu/a11yfirst/
-Full featured CKEditor demo in the project site: http://a11yfirst.library.illinois.edu/ckeditor/samples/
 
 ## Latest Toolbar Design
 ![A11yFirst Toolbar Design](https://github.com/a11yfirst/design-resources/blob/master/latest/toolbar.png)
