@@ -1,15 +1,15 @@
 ## Using [CKBuilder](http://ckeditor.com/builder)
 
-### 1. Use the Standard configuration as starting point.
+### 1. Use the *Standard* configuration as the starting point
 
-### 2. Add the following optional plugins
+### 2. Select the following from *Available plugins*
 * [Code Snippet](http://ckeditor.com/addon/codesnippet)
 * [Content Templates](http://ckeditor.com/addon/templates)
 * [Find / Replace](http://ckeditor.com/addon/find)
 * [Language](http://ckeditor.com/addon/language)
 * [Show Blocks](http://ckeditor.com/addon/showblocks)
 
-### 3. These may be needed later
+### 3. These additional plugins may be needed later
 * [Accessibility Checker (later)](http://ckeditor.com/addon/a11ychecker)
 * [Dropdown menu manager ??](http://ckeditor.com/addon/dropdownmenumanager)
 * [List Style (later)](http://ckeditor.com/addon/liststyle)
