@@ -9,8 +9,8 @@
 * [Language](http://ckeditor.com/addon/language)
 * [Show Blocks](http://ckeditor.com/addon/showblocks)
 
-### 3. These additional plugins may be needed later
-* [Accessibility Checker (later)](http://ckeditor.com/addon/a11ychecker)
-* [Dropdown menu manager ??](http://ckeditor.com/addon/dropdownmenumanager)
-* [List Style (later)](http://ckeditor.com/addon/liststyle)
+### 3. These plugins may be needed later (TBD)
+* [Accessibility Checker](http://ckeditor.com/addon/a11ychecker)
+* [Dropdown menu manager](http://ckeditor.com/addon/dropdownmenumanager)
+* [List Style](http://ckeditor.com/addon/liststyle)
 * [Panel Button](http://ckeditor.com/addon/panelbutton)
